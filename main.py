@@ -13,6 +13,7 @@ import sys
 
 
 def mst_total(data: bytes) -> int:
+    # Parse every integer at once; the sort dominates the runtime.
     nums = list(map(int, data.split()))
     if len(nums) < 2:
         return -1
